@@ -1,35 +1,11 @@
-su -
-apt update
-apt install sudo
-usermod -aG sudo username
+Debian setup
 
-sudo apt update
-sudo apt install \
-    i3 \
-    xorg \
-    xterm \
-    xclip \
-    xinput \
-    maim \
-    pipewire \
-    pipewire-pulse \
-    wireplumber \
-    fonts-jetbrains-mono \
-    curl \
-    git \
-    vim
+1. As root, install sudo and git, then log out and back in:
 
-sudo apt install extrepo
-sudo extrepo enable nvidia-cuda
-sudo apt update
-sudo apt install \
-    linux-headers-amd64 \
-    nvidia-driver-pinning-615
-sudo apt install nvidia-open
-sudo mokutil --import /var/lib/dkms/mok.pub
-sudo reboot
+    su -
+    apt update
+    apt install sudo git
+    usermod -aG sudo YOUR_USERNAME
 
-ip link
-sudo vi /etc/network/interfaces
-sudo ifdown wlo1
-sudo ifup --verbose wlo1
+2. Clone this repo and run ./setup.sh
+3. NVIDIA machines only: run ./nvidia.sh, reboot and select "Enroll MOK"
