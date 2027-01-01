@@ -30,3 +30,5 @@ ln -sf "$dir/x11/Xresources" "$HOME/.Xresources"
 
 mkdir -p "$HOME/.config/i3"
 ln -sf "$dir/i3/config" "$HOME/.config/i3/config"
+
+ln -sf "$dir/git/gitconfig" "$HOME/.gitconfig"
