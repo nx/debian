@@ -3,9 +3,14 @@
 
 set -eu
 
-config=$(realpath "$(dirname "$0")/disable-ipv6.cfg")
+config=$(dirname "$0")/disable-ipv6.cfg
 destination=/etc/default/grub.d/disable-ipv6.cfg
 
+[ -f "$config" ] || { echo "Missing: $config" >&2; exit 1; }
+
 mkdir -p "$(dirname "$destination")"
-ln -sf "$config" "$destination"
+rm -f "$destination"
+cp "$config" "$destination"
 update-grub
+
+echo "Reboot to apply."
