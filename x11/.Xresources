@@ -1,0 +1,5 @@
+Xft.dpi: 144
+XTerm*faceName: JetBrains Mono
+XTerm*faceSize: 12
+XTerm*metaSendsEscape: true
+XTerm*termName: xterm-256color

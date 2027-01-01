@@ -9,3 +9,6 @@ dir=$(realpath "$(dirname "$0")")
 mkdir -p "$HOME/.vim"
 ln -sf "$dir/vim/.vimrc" "$HOME/.vimrc"
 ln -sfT "$dir/vim/colors" "$HOME/.vim/colors"
+
+ln -sf "$dir/x11/.Xresources" "$HOME/.Xresources"
+[ -z "${DISPLAY:-}" ] || xrdb -merge "$HOME/.Xresources"
