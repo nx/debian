@@ -19,7 +19,6 @@ sudo apt install -y \
     wireplumber \
     fonts-jetbrains-mono \
     curl \
-    git \
     vim
 
 mkdir -p "$HOME/.vim"
