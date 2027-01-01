@@ -9,3 +9,4 @@ Debian setup
 
 2. Clone this repo and run ./setup.sh
 3. NVIDIA machines only: run ./nvidia.sh, reboot and select "Enroll MOK"
+4. Optional, to disable IPv6: run sudo ./grub/disable-ipv6.sh and reboot
