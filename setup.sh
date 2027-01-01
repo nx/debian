@@ -1,0 +1,11 @@
+#!/bin/sh
+
+set -eu
+
+[ "$(id -u)" -ne 0 ] || { echo "Run without sudo" >&2; exit 1; }
+
+dir=$(realpath "$(dirname "$0")")
+
+mkdir -p "$HOME/.vim"
+ln -sf "$dir/vim/.vimrc" "$HOME/.vimrc"
+ln -sfT "$dir/vim/colors" "$HOME/.vim/colors"
