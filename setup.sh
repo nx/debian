@@ -27,3 +27,6 @@ ln -sfT "$dir/vim/colors" "$HOME/.vim/colors"
 
 ln -sf "$dir/x11/Xresources" "$HOME/.Xresources"
 [ -z "${DISPLAY:-}" ] || xrdb -merge "$HOME/.Xresources"
+
+mkdir -p "$HOME/.config/i3"
+ln -sf "$dir/i3/config" "$HOME/.config/i3/config"
